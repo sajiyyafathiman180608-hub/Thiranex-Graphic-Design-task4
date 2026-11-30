@@ -30,8 +30,8 @@ Examples of AI applications in:
 - **Design Style:** Modern, minimal and educational
 
 ### Files Included
-- `AI-Infographic.png` – High-quality infographic image.
-- `AI-Infographic.pdf` – PDF version of the infographic.
+- `ARTIFICIAL INTELLIGENCE.png` – High-quality infographic image.
+- `ARTIFICIAL INTELLIGENCE.pdf` – PDF version of the infographic.
 
 ### Objective
 To communicate the basic concepts and everyday applications of Artificial Intelligence through a clear, visually engaging infographic.
